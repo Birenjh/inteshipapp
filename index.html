@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>InternWorldHub | Internships and Training</title>
+<meta name="description" content="InternWorldHub: free internship and training programs, real listings, and transparent pricing.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="container nav">
+    <a href="#home" class="brand"><img src="logo.jpg" alt="InternWorldHub logo"><span>InternWorldHub</span></a>
+    <nav class="nav-links">
+      <a href="#programs">Programs</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#apply">Apply</a>
+      <a href="#dashboard">Dashboard</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="container">
+    <img src="logo.jpg" alt="InternWorldHub">
+    <h1>Learn by doing with <span class="grad">internships and training</span></h1>
+    <p>InternWorldHub offers free training programs in AI/ML, data analysis and DSA, with a clear structure, a fair selection process, and honest pricing for any certificate.</p>
+    <a href="#apply" class="btn btn-primary">Apply Now</a>
+    <a href="#programs" class="btn btn-outline" style="margin-left:8px">See Programs</a>
+  </div>
+</section>
+
+<!-- PROGRAMS -->
+<section id="programs">
+  <div class="container">
+    <h2>Our Programs</h2>
+    <p class="sub">Free to join. Selection is based on a short process described below.</p>
+    <div class="grid">
+      <div class="card">
+        <span class="tag">Free</span>
+        <h3>AI / ML Internship</h3>
+        <p>Duration: 3 months (part-time, online)</p>
+        <ul>
+          <li>Python, data cleaning, and pandas</li>
+          <li>Machine learning basics with scikit-learn</li>
+          <li>Building a small project to show</li>
+        </ul>
+      </div>
+      <div class="card">
+        <span class="tag">Free</span>
+        <h3>Data Analysis Internship</h3>
+        <p>Duration: 3 months (part-time, online)</p>
+        <ul>
+          <li>Excel, SQL, and dashboards</li>
+          <li>Real dataset project</li>
+          <li>Reporting basics</li>
+        </ul>
+      </div>
+      <div class="card">
+        <span class="tag">Free</span>
+        <h3>DSA Practice Track</h3>
+        <p>Duration: 2 months (online)</p>
+        <ul>
+          <li>Arrays, strings, recursion, and searching</li>
+          <li>Weekly mock problems</li>
+          <li>Preparation for technical rounds</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="card" style="margin-top:22px">
+      <h3>How selection works</h3>
+      <ul>
+        <li><strong>Step 1:</strong> Submit the application form below.</li>
+        <li><strong>Step 2:</strong> Online aptitude test.</li>
+        <li><strong>Step 3:</strong> Technical round (basic questions in your chosen track).</li>
+        <li><strong>Step 4:</strong> HR round (short conversation about goals and availability).</li>
+        <li><strong>Step 5:</strong> Shortlisted candidates are emailed with next steps.</li>
+      </ul>
+      <p style="margin-top:10px">Only the program itself is free. See the pricing section for anything that has a fee.</p>
+    </div>
+  </div>
+</section>
+
+<!-- PRICING -->
+<section id="pricing">
+  <div class="container">
+    <h2>Pricing</h2>
+    <p class="sub">Everything you may pay for, stated upfront</p>
+    <div class="price-box">
+      <h3>Completion Certificate</h3>
+      <p class="amount">₹69 <span style="font-size:1rem;color:var(--muted)">one-time fee</span></p>
+      <ul>
+        <li>Covers: certificate generation, printing, and a verification link.</li>
+        <li>Issued by: InternWorldHub. It is not issued by any other company.</li>
+        <li>Not included: any claim that a third-party company or MNC has verified it, unless a partner has confirmed this in writing.</li>
+        <li>Program enrollment, interviews and training: free.</li>
+      </ul>
+    </div>
+    <p class="note">Update this section if the fee or what it covers changes.</p>
+  </div>
+</section>
+
+<!-- APPLY -->
+<section id="apply">
+  <div class="container">
+    <h2>Apply</h2>
+    <p class="sub">Fill in the form. Your application is saved on this device for now.</p>
+    <div class="form-wrap">
+      <form class="form" id="applyForm">
+        <label>Full name</label>
+        <input required name="name" placeholder="Your full name">
+        <div class="row">
+          <div>
+            <label>Email</label>
+            <input required type="email" name="email" placeholder="you@email.com">
+          </div>
+          <div>
+            <label>Phone</label>
+            <input required name="phone" placeholder="10-digit number">
+          </div>
+        </div>
+        <div class="row">
+          <div>
+            <label>Qualification</label>
+            <select name="qualification" required>
+              <option value="">Select</option>
+              <option>Intermediate</option>
+              <option>B.Tech / B.E.</option>
+              <option>B.Sc</option>
+              <option>BBA / BCA</option>
+              <option>B.Com / BA</option>
+              <option>Graduate / Post-graduate</option>
+            </select>
+          </div>
+          <div>
+            <label>Program</label>
+            <select name="program" required>
+              <option value="">Select</option>
+              <option>AI / ML Internship</option>
+              <option>Data Analysis Internship</option>
+              <option>DSA Practice Track</option>
+            </select>
+          </div>
+        </div>
+        <label>Why do you want to join? (2 lines)</label>
+        <textarea name="why" rows="3" placeholder="Your goals and availability"></textarea>
+        <label>Resume or LinkedIn / GitHub link (optional)</label>
+        <input name="link" placeholder="https://">
+        <label>
+          <input type="checkbox" required style="width:auto"> I confirm the information is true, and I understand the certificate fee stated above.
+        </label>
+        <button class="btn btn-primary" type="submit">Submit Application</button>
+        <div class="msg" id="applyMsg"></div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- DASHBOARD -->
+<section id="dashboard">
+  <div class="container">
+    <h2>Application Dashboard</h2>
+    <p class="sub">Shows applications submitted from this device. Statuses are updated by our team, not automatically.</p>
+    <div class="stats">
+      <div class="stat"><b id="totalApps">0</b><span>Applications on this device</span></div>
+      <div class="stat"><b id="pendingApps">0</b><span>Awaiting review</span></div>
+    </div>
+    <table>
+      <thead>
+        <tr><th>Name</th><th>Program</th><th>Date</th><th>Status</th></tr>
+      </thead>
+      <tbody id="appTable">
+        <tr><td colspan="4" class="empty">No applications yet.</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- PARTNERS AND TESTIMONIALS -->
+<section>
+  <div class="container">
+    <h2>Partners and Student Stories</h2>
+    <p class="sub">We will list partners and testimonials only after they are confirmed.</p>
+    <div class="grid">
+      <div class="placeholder">Partner logos will appear here once agreements are signed.</div>
+      <div class="placeholder">Student testimonials will appear here after students complete their program and agree to share their feedback.</div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="container">
+    <h2>Contact</h2>
+    <p class="sub">Questions about programs, fees, or selection</p>
+    <div class="grid">
+      <div class="card"><h3>Email</h3><p>Add your official email here</p></div>
+      <div class="card"><h3>Address</h3><p>Ameerpet, Hyderabad, Telangana (add full address)</p></div>
+      <div class="card"><h3>Phone</h3><p>Add your official number here</p></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <p><strong>InternWorldHub</strong> &middot; Internships and training programs</p>
+    <p>&copy; <span id="year"></span> InternWorldHub. All rights reserved.</p>
+  </div>
+</footer>
+
+<script>
+  document.getElementById("year").textContent = new Date().getFullYear();
+
+  const KEY = "iwh_applications";
+  const apps = JSON.parse(localStorage.getItem(KEY) || "[]");
+
+  function esc(s) {
+    return String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  }
+
+  function renderDashboard() {
+    document.getElementById("totalApps").textContent = apps.length;
+    document.getElementById("pendingApps").textContent = apps.filter(a => a.status === "Awaiting review").length;
+    const body = document.getElementById("appTable");
+    if (!apps.length) {
+      body.innerHTML = `<tr><td colspan="4" class="empty">No applications yet.</td></tr>`;
+      return;
+    }
+    body.innerHTML = apps.map(a => `
+      <tr>
+        <td>${esc(a.name)}</td>
+        <td>${esc(a.program)}</td>
+        <td>${esc(a.date)}</td>
+        <td><span class="status">${esc(a.status)}</span></td>
+      </tr>`).join("");
+  }
+
+  document.getElementById("applyForm").addEventListener("submit", e => {
+    e.preventDefault();
+    const data = Object.fromEntries(new FormData(e.target));
+    apps.unshift({
+      name: data.name,
+      email: data.email,
+      phone: data.phone,
+      qualification: data.qualification,
+      program: data.program,
+      why: data.why || "",
+      link: data.link || "",
+      date: new Date().toISOString().slice(0, 10),
+      status: "Awaiting review"
+    });
+    localStorage.setItem(KEY, JSON.stringify(apps));
+    e.target.reset();
+    const msg = document.getElementById("applyMsg");
+    msg.className = "msg ok";
+    msg.textContent = "Application received. You will be contacted by email after review.";
+    renderDashboard();
+    // Production: send data to your server or Google Form instead of saving only in this browser.
+  });
+
+  renderDashboard();
+</script>
+</body>
+</html>
